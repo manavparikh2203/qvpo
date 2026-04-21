@@ -1,0 +1,4 @@
+gymnasium[mujoco]==0.29.1
+matplotlib>=3.7
+pandas>=1.5
+tensorboardX>=2.6
