@@ -62,3 +62,23 @@ Or:
 ```bash
 python evaluate_v4.py --run_dir results_v4/qvpo_Hopper-v4/<run_id> --cuda cuda:0
 ```
+
+## Record a rollout video
+
+After training, record an MP4 from the saved `best` checkpoint:
+
+```bash
+python record_video_v4.py --env_name HalfCheetah-v4 --id <run_id> --cuda cuda:0
+```
+
+Or with an explicit run folder:
+
+```bash
+python record_video_v4.py --run_dir results_v4/qvpo_HalfCheetah-v4/<run_id> --cuda cuda:0
+```
+
+This writes:
+
+```text
+results_v4/qvpo_HalfCheetah-v4/<run_id>/HalfCheetah-v4_best.mp4
+```

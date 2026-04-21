@@ -6,9 +6,11 @@ except ImportError:
     GYM_BACKEND = "gym"
 
 
-def make_env(env_name, render=False):
+def make_env(env_name, render=False, render_mode=None):
     kwargs = {}
-    if GYM_BACKEND == "gymnasium" and render:
+    if render_mode is not None:
+        kwargs["render_mode"] = render_mode
+    elif GYM_BACKEND == "gymnasium" and render:
         kwargs["render_mode"] = "human"
     return gym.make(env_name, **kwargs)
 
